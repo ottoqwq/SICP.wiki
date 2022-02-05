@@ -1,5 +1,10 @@
 # Chapter1: Building Abstractions with Procedures
-# Chapter2: Building Abstractions with Data
-# Chapter3: Modularity, Objects, and State
-# Chapter4: Metalinguistic Abstraction
-# Chapter5: Computing with Register Machines
+The first chapter aims to understand the basic concepts of procedures and how to deal with the data.
+
+In this chapter you will learn:
+
+**1***Combining several simple ideas into one compund one, thus all complex ideas are made*
+
+**2***Brining two ideas together, an setting them by ine another so as to tak a view of them at once, in order to get all its ideas of relations*
+
+**3***To seperate them from all other ideas that accompany them in their real existence(that is the abstraction)*
